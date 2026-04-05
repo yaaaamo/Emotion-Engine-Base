@@ -1,0 +1,4 @@
+{"user_text":"I feel lonely and hurt."}
+{"user_text":"Whatever, this is stupid."}
+{"user_text":"Now I feel anxious and worried about everything."}
+
